@@ -24,7 +24,7 @@ description: Tailwind CSS快速入门
 
 CDN仅用于开发环境，生产环境请使用构建工具打包。
 
-编辑器插件推荐：[IntelliSense for VS Code](https://·tailwindcss.com/docs/editor-setup)
+VS Code插件推荐：Tailwind CSS IntelliSense
 
 ## 核心概念
 ### 工具类
